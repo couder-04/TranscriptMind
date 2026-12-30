@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.svg" width="100%" alt="TranscriptMind: Long videos into short summaries" /></p>
+
 # TranscriptMind
 
 A study of how to summarize long YouTube transcripts, from extractive TextRank to PEGASUS, BART and T5.
